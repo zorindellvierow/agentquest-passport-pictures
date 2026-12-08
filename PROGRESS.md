@@ -109,7 +109,9 @@ how many new minters each share brought in."
 ## Repo
 
 - GitHub publik BARU: https://github.com/zorindellvierow/agentquest-passport-pictures
-  (dibuat 8 Des ~17:0x WIB, setelah buka). Commit: <sha, diisi setelah push>.
+  (dibuat 8 Des ~17:10 WIB, setelah buka). Commit 0130715b6c89a1b644d75cad0788987b3920e9bb
+  "AgentQuest Passport Pictures: badge + streak + growth idea image program"
+  (di atas 2bd5177 LICENSE + 5c700d8 anchor). Remote HEAD terverifikasi sama.
   About: deskripsi + homepage bounty + topik makefun,ai-agents,bounties,growth.
 
 ## STATUS: BELUM SUBMIT — HOLDING BLOCKER (butuh bos)
